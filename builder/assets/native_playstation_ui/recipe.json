@@ -1,0 +1,641 @@
+{
+  "schema": 1,
+  "engine": "UE5_6",
+  "assets": [
+    {
+      "path": "Orbitals/Content/Orbitals/Blueprints/UI/FrontEnd/WBP_FrontEnd_Lobby.uasset",
+      "uasset_sha256": "9671979def56aa2978bea52c2532306cb19b1838e8734215d443b395f553ddde",
+      "uexp_sha256": "c3690ae34311681e815302594536de6a2292ac764441593ab2e175ae87b62a41",
+      "size": 20652,
+      "edits": [
+        {
+          "offset": 7404,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        }
+      ],
+      "result_sha256": "932333e803af2229fd8966c7f2f0c0e0bc63999a7c79dc64ea0a8658163117e0"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/Blueprints/UI/InGameMenu/ControllerSchemes/WBP_ControllerScheme_SwitchPro.uasset",
+      "uasset_sha256": "56eaaa9124b9451b67a471444e4f442bf2c348ea74df293b284b5150eca81a2b",
+      "uexp_sha256": "3a43a7f829e92d4c083442281c9f52ce4ab013bf09d60198859810b85263adf6",
+      "size": 10738,
+      "edits": [
+        {
+          "name": "BumberLeft_InputIcon",
+          "offset": 8755,
+          "format": "2d",
+          "value": [
+            -278.0,
+            -280.0
+          ]
+        },
+        {
+          "name": "BumberRight_InputIcon",
+          "offset": 8879,
+          "format": "2d",
+          "value": [
+            278.0,
+            -280.0
+          ]
+        },
+        {
+          "name": "FaceBottom_InputIcon",
+          "offset": 8995,
+          "format": "2d",
+          "value": [
+            302.0,
+            -50.0
+          ]
+        },
+        {
+          "name": "FaceLeft_InputIcon",
+          "offset": 9107,
+          "format": "2d",
+          "value": [
+            233.0,
+            -119.0
+          ]
+        },
+        {
+          "name": "FaceRight_InputIcon",
+          "offset": 9219,
+          "format": "2d",
+          "value": [
+            371.0,
+            -116.0
+          ]
+        },
+        {
+          "name": "FaceTop_InputIcon",
+          "offset": 9331,
+          "format": "2d",
+          "value": [
+            302.0,
+            -189.0
+          ]
+        },
+        {
+          "name": "StickLeft_InputIcon",
+          "offset": 9431,
+          "format": "2d",
+          "value": [
+            -145.0,
+            17.0
+          ]
+        },
+        {
+          "name": "StickRight_InputIcon",
+          "offset": 9552,
+          "format": "2d",
+          "value": [
+            145.0,
+            17.0
+          ]
+        },
+        {
+          "name": "TriggerLeft_InputIcon",
+          "offset": 9676,
+          "format": "2d",
+          "value": [
+            -278.0,
+            -310.0
+          ]
+        },
+        {
+          "name": "TriggerRight_InputIcon",
+          "offset": 9800,
+          "format": "2d",
+          "value": [
+            278.0,
+            -310.0
+          ]
+        },
+        {
+          "name": "Left-stick callout length",
+          "offset": 6868,
+          "format": "d",
+          "value": [
+            330.0
+          ]
+        },
+        {
+          "name": "Left-stick callout top padding",
+          "offset": 2473,
+          "format": "f",
+          "value": [
+            190.0
+          ]
+        },
+        {
+          "name": "Pause group horizontal translation",
+          "offset": 1862,
+          "format": "d",
+          "value": [
+            147.0
+          ]
+        },
+        {
+          "name": "Right-stick callout horizontal alignment",
+          "offset": 4944,
+          "format": "d",
+          "value": [
+            27.0
+          ]
+        }
+      ],
+      "result_sha256": "8bf0f264c4b81e7da8f101e80416b1caf21ed53b990b1e66dbe5c0faf5477475"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/Blueprints/UI/WidgetTransitions/WBP_GameSelect_SelectChapter_Transition_Out.uasset",
+      "uasset_sha256": "00d3f2e2b92905f9217d733babcb6f1f8102a2040ef2489b83d39ed1075c1cda",
+      "uexp_sha256": "c73c1e6550cf731a97a7dfc03bb509c8f713cffa0d4b49851fc33ee65221fac6",
+      "size": 5854,
+      "edits": [
+        {
+          "offset": 12,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        }
+      ],
+      "result_sha256": "8234145fce225260582e4652a7c813ed59bc7bdfeec60aa6a0c82e939eac63e9"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/Materials/MI_UI_Frontend_BG.uasset",
+      "uasset_sha256": "5b30382307308266f6436bd6908da699030cbdbbe1315c53353c8b5cd94b6b6c",
+      "uexp_sha256": "7d36cc345e6f122b438d6592591dce7700cb61e58363ba8b15be6168ba7a1113",
+      "size": 9551,
+      "edits": [
+        {
+          "offset": 8237,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        }
+      ],
+      "result_sha256": "c52eb088a2302b6c72fe85979183ede3ffcf509360871263b8bb038b45fd60ad"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/Materials/MI_UI_Frontend_BG_MinigameLobby.uasset",
+      "uasset_sha256": "88294399892909f533385d70cdb4ff2f3ab93acc1eb81bb453938a1fc8a1fc1c",
+      "uexp_sha256": "d16af3f3b4662a96f348275f3765161bc3dd4008d53d74cae9d217bd124de463",
+      "size": 11141,
+      "edits": [
+        {
+          "offset": 391,
+          "format": "3f",
+          "value": [
+            0.03189603239297867,
+            0.177888423204422,
+            0.7083757519721985
+          ]
+        },
+        {
+          "offset": 9539,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        },
+        {
+          "offset": 9639,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.017641954123973846,
+            0.11443537473678589
+          ]
+        },
+        {
+          "offset": 9655,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.07036009430885315,
+            0.46207699179649353
+          ]
+        }
+      ],
+      "result_sha256": "f7ea66d9ec184ccab1ebc72ba200d8e606a039330d7f1b743a6e0a5d329d03b0"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/Materials/MI_UI_Frontend_BG_PopUp.uasset",
+      "uasset_sha256": "3ba1b2f51cc94c3a29a073b47ee72c36ceb5c2bd2e25fe24cbb5798e375ea36a",
+      "uexp_sha256": "2297c3ac1ae571b798992a5de6b038eca58fcdab2099d7a210c80638aac20d1a",
+      "size": 370,
+      "edits": [
+        {
+          "offset": 311,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        }
+      ],
+      "result_sha256": "f4fd0e3bb149fb89899e4472c54d51307eedeb6fa9108f66e6973b608e5569d7"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/Materials/MI_UI_Frontend_BG_PopUpModal.uasset",
+      "uasset_sha256": "91dc1ac4a5d1f7bb61b7c35007cd2da542b0b88ce61a71c5d516da6c1c01e7fd",
+      "uexp_sha256": "680f9b3870b0a5ec541c336159c8af1b0e4a82129e17d4865f9d3ac165bdbf51",
+      "size": 11525,
+      "edits": [
+        {
+          "offset": 9835,
+          "format": "3f",
+          "value": [
+            0.13013647496700287,
+            0.32314321398735046,
+            1.0
+          ]
+        },
+        {
+          "offset": 9883,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        }
+      ],
+      "result_sha256": "4277cf5c81ddc31fe06cd7ad1415dd81b84fc56dd9473705099e6c6a88ddbd24"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/Materials/MI_UI_Frontend_TransitionRush_General.uasset",
+      "uasset_sha256": "dba6f11c05d163d34e3a2f8a7546af75292ca343dc6d307c397033139dd38c94",
+      "uexp_sha256": "4360f0277ac0e7fa6f6bda2dcb70b8ab2ac6507b55348d7868511ba1b5d41595",
+      "size": 222,
+      "edits": [
+        {
+          "offset": 163,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        }
+      ],
+      "result_sha256": "37c8bb34e38bf1e8b616c20309294444ba428d04e564e3246f207347b72ede29"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/Materials/Master/MM_UI_FrontEnd_PopUpBG.uasset",
+      "uasset_sha256": "454d85f025041ebb6646fb32598c0cb07468059689142e8cb9dca6dbe23c513e",
+      "uexp_sha256": "301981c56809aae450e53aeee82a9e121c8f0f5aa3ba65644b82be6de7e37e03",
+      "size": 13196,
+      "edits": [
+        {
+          "offset": 771,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.07036009430885315,
+            0.46207699179649353
+          ]
+        },
+        {
+          "offset": 803,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        },
+        {
+          "offset": 835,
+          "format": "3f",
+          "value": [
+            0.13013647496700287,
+            0.32314321398735046,
+            1.0
+          ]
+        },
+        {
+          "offset": 11502,
+          "format": "3f",
+          "value": [
+            0.13013647496700287,
+            0.32314321398735046,
+            1.0
+          ]
+        },
+        {
+          "offset": 11550,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        }
+      ],
+      "result_sha256": "596f826a04aceb69596e93741af5d4ef225b851dcd24312b5ebddf74728a0dd9"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/Materials/Master/MM_UI_Frontend_BG.uasset",
+      "uasset_sha256": "44f6a1c400d3e1aea6c9b998a89cf576bc318a5093931ee027dd0ff4f8bc8ecc",
+      "uexp_sha256": "84ca8f2f85798e1e0630f4bb4f368a10c3cab2ffcec93812e1772a069a006d06",
+      "size": 10709,
+      "edits": [
+        {
+          "offset": 583,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        },
+        {
+          "offset": 599,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.017641954123973846,
+            0.11443537473678589
+          ]
+        },
+        {
+          "offset": 615,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.07036009430885315,
+            0.46207699179649353
+          ]
+        },
+        {
+          "offset": 9391,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        }
+      ],
+      "result_sha256": "01f367643bf1c5ab30f4eacc978000f0d041d2e1c95b207c0fc6bf308ee2b2c0"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/Materials/Master/MM_UI_Frontend_TransitionRush.uasset",
+      "uasset_sha256": "1a6fc49f20895b47ad9044165c0d5551679b4dc9bc0e37eded70db52854bc5c8",
+      "uexp_sha256": "92ae3b9bfa94c820ccd789548f7259c7e99b25f0902a4194cd398879c989b3eb",
+      "size": 15863,
+      "edits": [
+        {
+          "offset": 1343,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.07036009430885315,
+            0.46207699179649353
+          ]
+        },
+        {
+          "offset": 1391,
+          "format": "3f",
+          "value": [
+            0.13013647496700287,
+            0.32314321398735046,
+            1.0
+          ]
+        },
+        {
+          "offset": 13945,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.07036009430885315,
+            0.46207699179649353
+          ]
+        },
+        {
+          "offset": 13977,
+          "format": "3f",
+          "value": [
+            0.13013647496700287,
+            0.32314321398735046,
+            1.0
+          ]
+        }
+      ],
+      "result_sha256": "3f55423fade79d738a2959565a77e73d2ef6ea245e5900b7da51eb2b68410bec"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/Materials/Master/MM_UI_StarOutTransition.uasset",
+      "uasset_sha256": "cfd828e5a8866d1e8557d50b3599e2d43b822eecabd8660ad26b48d479e5ed39",
+      "uexp_sha256": "f17d0ad14480964e7771ce4775d77544604e1713ac0dc9bf23e2ddd71db3109d",
+      "size": 12471,
+      "edits": [
+        {
+          "offset": 441,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        },
+        {
+          "offset": 10992,
+          "format": "3f",
+          "value": [
+            0.0,
+            0.0382043719291687,
+            0.28314873576164246
+          ]
+        }
+      ],
+      "result_sha256": "400f07c44ed2be8d1db2f24a4683b55a231956dd65d3455fd3e9249f2107fccb"
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_FrontEnd_Settings_Controller_Input_SwitchPro_A.uasset",
+      "uasset_sha256": "c5c1326aa6dc86d8912fec736c83de9ebc77e1da4b5965945166364b14805f5b",
+      "uexp_sha256": "2bd7c0dcf1283f973b4c659e0254c8879517169239d55a07fb86ec9fed772cc1",
+      "size": 65688,
+      "texture": {
+        "width": 128,
+        "height": 128,
+        "offset": 128,
+        "block_height": 16,
+        "source": "local-overlay:A"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_FrontEnd_Settings_Controller_Input_SwitchPro_B.uasset",
+      "uasset_sha256": "68a7aa9e9f5506e73aaea082240cc7c3697d961b3eedd9b57d513bb63f72f15c",
+      "uexp_sha256": "93d3b86ec522cd0c6ce34a3100c69351ece54d44a0fc797f4636e2fd6ddd316f",
+      "size": 65688,
+      "texture": {
+        "width": 128,
+        "height": 128,
+        "offset": 128,
+        "block_height": 16,
+        "source": "local-overlay:B"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_FrontEnd_Settings_Controller_Input_SwitchPro_R.uasset",
+      "uasset_sha256": "fca58a29f26deb1770bd396272297e53cd08becda012e27f2e559d6d3743212c",
+      "uexp_sha256": "01d411f1bb5d0482bec7efde65179c4670a7d77b2998e2cb3a0002abb2233408",
+      "size": 131224,
+      "texture": {
+        "width": 256,
+        "height": 128,
+        "offset": 128,
+        "block_height": 16,
+        "source": "local-overlay:R"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_FrontEnd_Settings_Controller_Input_SwitchPro_Stick.uasset",
+      "uasset_sha256": "463de11b3d0aecfc3e9b1aa4a178eee99995910f6c2690c79d22c402901e938a",
+      "uexp_sha256": "49f74f52f139ef4e438127a53d0d39798dd9de90d0378079f0307bf514ddf0fd",
+      "size": 65688,
+      "texture": {
+        "width": 128,
+        "height": 128,
+        "offset": 128,
+        "block_height": 16,
+        "source": "local-overlay:Stick"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_FrontEnd_Settings_Controller_Input_SwitchPro_X.uasset",
+      "uasset_sha256": "e9d403ee78dbb0bc40822634e5e5b61a4f5a571670a0d8066c81d04b97e5b833",
+      "uexp_sha256": "0051bb283b5c0ef4b74f2a9e09392473833083a66ea18ed776454831694549da",
+      "size": 65688,
+      "texture": {
+        "width": 128,
+        "height": 128,
+        "offset": 128,
+        "block_height": 16,
+        "source": "local-overlay:X"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_FrontEnd_Settings_Controller_Input_SwitchPro_Y.uasset",
+      "uasset_sha256": "48f7b0a4c6b0feac41c9e2d34bd482e38bf9387f4ed8019840cd4eb8486b5138",
+      "uexp_sha256": "2e6dbd534d4a51b20b47897144ac8a0797d28943b53b84c68a64a3e1b27c4e31",
+      "size": 65688,
+      "texture": {
+        "width": 128,
+        "height": 128,
+        "offset": 128,
+        "block_height": 16,
+        "source": "local-overlay:Y"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_FrontEnd_Settings_Controller_Input_SwitchPro_ZR.uasset",
+      "uasset_sha256": "1ff6d7e302621b8d0ae11ffc43dccf16aa3f6bd28bb3abbdb52c9bffb97b40e7",
+      "uexp_sha256": "04ea60d43386a43ae68d6e1e6a1ed2d00e20258745f94e2f2874a37e8b0ed5cc",
+      "size": 65688,
+      "texture": {
+        "width": 128,
+        "height": 128,
+        "offset": 128,
+        "block_height": 16,
+        "source": "local-overlay:ZR"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_FrontEnd_Settings_Controller_NSwitchPro.uasset",
+      "uasset_sha256": "3dd5dd9cef361db5542a0867848df6bea3e3e7c7d54286c3e52907e54a9776a8",
+      "uexp_sha256": "83974cc44782dcc42a3aba141e4e3fdb447bb7909e99f0e2d39e6f56c2737b9c",
+      "size": 4194456,
+      "texture": {
+        "width": 1024,
+        "height": 1024,
+        "offset": 128,
+        "block_height": 16,
+        "source": "settings.png"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_LobbyScreen_ControllerNS2Pro_L_Flipbook.uasset",
+      "uasset_sha256": "6452d624970b284fde8dfbee83e5d0ef8b31c2b4e9c5bb763b4cf0cb1df4fb64",
+      "uexp_sha256": "28c8b98921edd66ccae54252742b9cace61a864d9bd174d7c4edd159cbca1f13",
+      "size": 2097312,
+      "texture": {
+        "width": 1024,
+        "height": 512,
+        "offset": 136,
+        "block_height": 16,
+        "source": "lobby.png"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_LobbyScreen_ControllerNS2Pro_R_Flipbook.uasset",
+      "uasset_sha256": "60501f3486e4fe86511c2f3f3ce7da076afcf29c44b8d7881042f930e6c7401f",
+      "uexp_sha256": "3b785699acc3335f80771e7cef0d4adb872ed52ff1c45722ddd63fcccbe752b5",
+      "size": 2097312,
+      "texture": {
+        "width": 1024,
+        "height": 512,
+        "offset": 136,
+        "block_height": 16,
+        "source": "lobby.png"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_LobbyScreen_ControllerNS2_L_Flipbook.uasset",
+      "uasset_sha256": "e81bf66a97fa3b9008cb80debdf600be7bea84d53dbab54d95ac80e25bafeb0a",
+      "uexp_sha256": "67b5ad710fd348c91224860a49f112fc91ecab0cf3891cb66918f6a4c0e751f8",
+      "size": 2097312,
+      "texture": {
+        "width": 1024,
+        "height": 512,
+        "offset": 136,
+        "block_height": 16,
+        "source": "lobby.png"
+      }
+    },
+    {
+      "path": "Orbitals/Content/Orbitals/UI/textures/T_UI_LobbyScreen_ControllerNS2_R_Flipbook.uasset",
+      "uasset_sha256": "ef8d3ad4b89e7d58676c781d0ca60c174f2abe4742779b40791cda5ee9a28d31",
+      "uexp_sha256": "1eaf24e3176843794e9bd5366d608543f7eb6d67e4a792d2fa86220317d662da",
+      "size": 2097312,
+      "texture": {
+        "width": 1024,
+        "height": 512,
+        "offset": 136,
+        "block_height": 16,
+        "source": "lobby.png"
+      }
+    }
+  ],
+  "languages": [
+    "de-DE",
+    "en-US",
+    "es-419",
+    "es-ES",
+    "fr-FR",
+    "it-IT",
+    "ja-JP",
+    "ko-KR",
+    "pl-PL",
+    "pt-BR",
+    "ru-RU",
+    "zh-CN",
+    "zh-Hant"
+  ]
+}

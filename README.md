@@ -1,10 +1,14 @@
 # Orbitals PS5-Port (`PPSA99201`)
 
+Experimental opt-in [Native PlayStation UI](docs/native-playstation-ui.md) builds
+a controller/menu overlay locally from your own dump. It is disabled by default;
+PS5 visual validation and settings callout-line alignment remain pending.
+
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![Target: PlayStation 5 (RADV NAVI21)](https://img.shields.io/badge/Target-PS5%20Fat%2FSlim%20(RADV%20NAVI21)-00439C.svg)](docs/ps5_vk_caps.json)
 [![Format: ShadowMountPlus .ffpkg (UFS2)](https://img.shields.io/badge/Format-ShadowMountPlus%20.ffpkg%20(UFS2)-36c98e.svg)](builder/ffpkg.py)
 
-> Unofficial native static recompilation port of ***Orbitals*** (Nintendo Switch 2) for **PlayStation 5 (Fat / Slim / Pro)** using AArch64→C static recompilation + Vulkan 1.3 (`RADV NAVI21`), built on **[OrbitalsPCRecomp](https://github.com/Dimi-Sama/OrbitalsPCRecomp)** and **SwitchRecomp**. Building the title requires a compatible PS5 homebrew SDK, host tools, and your own legally obtained game files. **This repository contains ZERO game files, keys, pre-translated shaders, or copyrighted artwork.**
+> Unofficial native static recompilation port of ***Orbitals*** (Nintendo Switch 2) for **PlayStation 5 (Fat / Slim / Pro)** using AArch64→C static recompilation + Vulkan 1.3 (`RADV NAVI21`), built on **[OrbitalsPCRecomp](https://github.com/Dimi-Sama/OrbitalsPCRecomp)** and **SwitchRecomp**. Building the title requires a compatible PS5 homebrew SDK, host tools, and your own legally obtained game files. **This repository contains ZERO game files, keys, pre-translated shaders, or extracted game artwork.**
 
 [Open the Builder and prepare your files](#desktop-builder-quick-start) · [Package the Builder from source](#package-the-builder-from-source)
 

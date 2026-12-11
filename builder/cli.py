@@ -284,6 +284,7 @@ def run_full_build(
     shader_cache_dir: Path | None = None,
     build_shaders: bool = False,
     pack_ffpkg: bool = False,
+    native_playstation_ui: bool = False,
     cover_image: Path | None = None,
     logo_image: Path | None = None,
     resolution: str = "1080",
@@ -320,6 +321,11 @@ def run_full_build(
         upstream_root=upstream_root,
         log_cb=lambda m: emit(8, m),
     )
+    if native_playstation_ui:
+        from builder.native_playstation_ui import prepare_game
+        resolved_game = prepare_game(
+            resolved_game, work_root / "native_ui", log=lambda m: emit(10, m)
+        )
     title_dir.mkdir(parents=True, exist_ok=True)
 
     emit(15, "[2/7] Recompiling AArch64 -> C & cross-compiling (-Os + AOT auto-discovery)...")
@@ -522,6 +528,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--logo-image", type=Path, default=None)
     p.add_argument("--build-shaders", action="store_true", help="Pre-translate all 23,134 shaders into orbitals_shaders.pack.")
     p.add_argument("--pack-ffpkg", action="store_true", help="Pack all-in-one UFS2 PPSA99201.ffpkg for ShadowMountPlus.")
+    p.add_argument("--native-playstation-ui", action="store_true", help="Build an experimental native PlayStation UI overlay locally (requires retoc, repak and Pillow).")
     p.add_argument("--deploy-ftp", metavar="PS5_IP", default=None, help="Deploy safely via FTP (saves protected).")
     p.add_argument("--storage-root", default="/data", help="PS5 storage root (/data, /mnt/ext1, /mnt/usb0).")
     p.add_argument("--ftp-port", type=int, default=2121)
@@ -575,6 +582,7 @@ def main(argv: list[str] | None = None) -> int:
             shader_cache_dir=args.shader_cache_dir,
             build_shaders=args.build_shaders,
             pack_ffpkg=args.pack_ffpkg,
+            native_playstation_ui=args.native_playstation_ui,
             resolution=args.resolution,
             ue_fps=args.ue_fps,
             jobs=args.jobs,
