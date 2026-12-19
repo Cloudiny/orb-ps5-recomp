@@ -39,6 +39,15 @@ shader-cache/
 *.pack
 *.ffpkg
 *.ffpkg.tmp
+# Cooked UI resources and local native-UI patch output must never be published.
+*.uasset
+*.uexp
+*.ubulk
+*.utoc
+*.ucas
+*.pak
+*.locres
+native-ui-*/
 *.sav
 *.log
 
