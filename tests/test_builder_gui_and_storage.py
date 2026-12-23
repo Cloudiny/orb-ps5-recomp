@@ -184,11 +184,14 @@ def test_build_reads_settings_on_the_gui_thread(tmp_path: Path, monkeypatch: pyt
         window.cover_edit.setText(str(artwork))
         window.logo_edit.setText(str(artwork))
         window.chk_ffpkg.setChecked(pack)
+        assert not window.chk_native_ui.isChecked()
+        window.chk_native_ui.setChecked(True)
         window.chk_pretranslate.setChecked(False)
         window.res_combo.setCurrentIndex(window.res_combo.findData("1440"))
         window.ip_edit.setText(" 192.0.2.1 ")
         window.port_spin.setValue(3456)
         watch(window.chk_ffpkg, "isChecked")
+        watch(window.chk_native_ui, "isChecked")
         watch(window.chk_pretranslate, "isChecked")
         watch(window.res_combo, "currentData")
         watch(window.ip_edit, "text")
@@ -202,6 +205,7 @@ def test_build_reads_settings_on_the_gui_thread(tmp_path: Path, monkeypatch: pyt
         build.assert_called_once()
         assert build.call_args.kwargs["build_shaders"] is False
         assert build.call_args.kwargs["pack_ffpkg"] is pack
+        assert build.call_args.kwargs["native_playstation_ui"] is True
         assert build.call_args.kwargs["resolution"] == "1440"
         sent, unused = (send_package, send_title) if pack else (send_title, send_package)
         unused.assert_not_called()

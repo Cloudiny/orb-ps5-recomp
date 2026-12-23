@@ -331,6 +331,7 @@ UI_STRINGS: dict[str, dict[str, str]] = {
         "lbl_game_lang": "Game Language",
         "chk_pretranslate": "Pre-translate shaders",
         "chk_ffpkg": "Create an all-in-one .ffpkg for ShadowMountPlus",
+        "chk_native_ui": "Native PlayStation UI (experimental; requires retoc and repak)",
         # Page 2: Layout & Art
         "p2_title": "Artwork and layout",
         "p2_desc": "Choose a cover and a transparent logo for the PS5 home screen.",
@@ -412,6 +413,7 @@ UI_STRINGS: dict[str, dict[str, str]] = {
         "lbl_game_lang": "Idioma del Juego",
         "chk_pretranslate": "Pretraducir los shaders",
         "chk_ffpkg": "Crear un paquete .ffpkg para ShadowMountPlus",
+        "chk_native_ui": "Interfaz PlayStation nativa (experimental; requiere retoc y repak)",
         # Page 2: Layout & Art
         "p2_title": "Arte y diseño",
         "p2_desc": "Elige una portada y un logotipo transparente para la pantalla de inicio de PS5.",
@@ -1129,6 +1131,9 @@ def _build_qt_classes() -> Any:
             self.chk_ffpkg.setChecked(True)
             self.chk_ffpkg.toggled.connect(lambda _v: self._refresh_tree())
             c2l.addWidget(self.chk_ffpkg)
+            self.chk_native_ui = QCheckBox()
+            self.chk_native_ui.setChecked(False)
+            c2l.addWidget(self.chk_native_ui)
             lay.addWidget(c2)
             lay.addStretch(1)
 
@@ -1381,6 +1386,7 @@ def _build_qt_classes() -> Any:
             self.lbl_game_lang.setText(t["lbl_game_lang"])
             self.chk_pretranslate.setText(t["chk_pretranslate"])
             self.chk_ffpkg.setText(t["chk_ffpkg"])
+            self.chk_native_ui.setText(t["chk_native_ui"])
 
             # Page 2
             self.p2_title.setText(t["p2_title"])
@@ -1831,6 +1837,7 @@ def _build_qt_classes() -> Any:
             storage_root = self._active_storage.root
             build_shaders = self.chk_pretranslate.isChecked()
             use_ffpkg = self.chk_ffpkg.isChecked()
+            use_native_ui = self.chk_native_ui.isChecked()
             resolution = str(self.res_combo.currentData())
             self._set_busy(True, label="PS5 Build...")
             cancel_request = CancelRequest() if sys.platform == "win32" else None
@@ -1854,6 +1861,7 @@ def _build_qt_classes() -> Any:
                     shader_cache_dir=shader_dir,
                     build_shaders=build_shaders,
                     pack_ffpkg=use_ffpkg,
+                    native_playstation_ui=use_native_ui,
                     cover_image=Path(cover_txt) if cover_txt and Path(cover_txt).is_file() else None,
                     logo_image=Path(logo_txt) if logo_txt and Path(logo_txt).is_file() else None,
                     resolution=resolution,

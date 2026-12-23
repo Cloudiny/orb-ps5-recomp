@@ -154,6 +154,7 @@ def dispatch(action, options):
         shader_cache_dir=options.get("shader_cache_dir"),
         build_shaders=bool(options.get("build_shaders", options.get("include_shaders", False))),
         pack_ffpkg=pack_ffpkg,
+        native_playstation_ui=bool(options.get("native_playstation_ui", False)),
         eboot_only=bool(options.get("eboot_only", False)),
         out_ffpkg=options.get("out_ffpkg") or options.get("ffpkg_out"),
         storage_root=str(options.get("storage_root") or "/data"),
