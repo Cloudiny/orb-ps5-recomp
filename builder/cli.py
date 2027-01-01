@@ -144,15 +144,22 @@ def _is_valid_sdk(sdk_dir: Path) -> bool:
     )
 
 
+def _macho_magic(header: bytes) -> bool:
+    return header[:4] in (b"\xcf\xfa\xed\xfe", b"\xfe\xed\xfa\xcf", b"\xca\xfe\xba\xbe", b"\xbe\xba\xfe\xca")
+
+
 def _linux_sdk_on_other_host(sdk_dir: Path) -> bool:
     """Identify the Linux kit before attempting to execute its compiler on a desktop host."""
     if sys.platform not in ("darwin", "win32"):
         return False
     try:
         with (sdk_dir / "tools/bin/clang").open("rb") as compiler:
-            return compiler.read(4) == b"\x7fELF"
+            header = compiler.read(4)
     except OSError:
         return False
+    if sys.platform == "darwin" and _macho_magic(header):
+        return False
+    return header == b"\x7fELF"
 
 
 def _is_valid_upstream(upstream_root: Path) -> bool:
